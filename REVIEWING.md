@@ -96,8 +96,10 @@ glossary lock → there is not one. The current pick can change.
    which is always a suggestion for writers, never a law.
 
 Beyond the chosen words, your comments are collected too: how you would explain a concept to a
-student, how words should be formed, notes on register. They go into the open terminology corpus
-with your credit preference honoured, and they outlive any single term. Everything you write is kept, including words that are not picked.
+student, how words should be formed, notes on register. Each comment is kept with the word it
+explains, as that word's background, and it outlives any single term. Comments are not yet
+published in the open terminology corpus; your review file, comments included, is public in this
+repository from the moment you open the pull request. Everything you write is kept, including words that are not picked.
 
 ## 4. Who can review
 
@@ -233,6 +235,9 @@ These never block a submission:
 
 ## 9. How packs become official
 
+The criteria below are the record of what makes a pack `reviewed` and `official`. They are a first
+version and can change; any change is made in this section.
+
 | status | meaning | criteria |
 | --- | --- | --- |
 | **experimental** | ships now, labeled experimental | mechanical gates pass; no native review required, because review is iterative and never blocks availability |
@@ -275,8 +280,9 @@ your identity remains withdrawable (§11).
 
 ## 11. Licensing, attribution, and your data
 
-- Words and comments you submit ship inside the Apache-2.0 language packs and are published in the
-  public research corpus under CC BY 4.0. Your commits carry a
+- Words you submit ship inside the Apache-2.0 language packs and are published in the public
+  research corpus under CC BY 4.0. Comments are kept with the word they explain and are not yet
+  published in the corpus (§3). Your commits carry a
   [DCO sign-off](CONTRIBUTING.md#developer-certificate-of-origin-dco) attesting the work is yours to
   give, and the Required boxes you tick record the same attestation together with the notice
   version.
