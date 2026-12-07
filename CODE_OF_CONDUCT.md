@@ -196,7 +196,6 @@ in their native languages.
 For questions or concerns about this Code of Conduct, please contact:
 
 - **Email:** <support@legesher.com>
-- **GitHub:** Report via Issues or Private Security Advisory
 - **Confidential Report:** <support@legesher.com> (mark subject as CONFIDENTIAL)
 
 We are committed to maintaining a safe, welcoming, and inclusive community for

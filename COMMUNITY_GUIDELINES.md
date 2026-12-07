@@ -73,8 +73,8 @@ language community tends to write; it does not gatekeep what an individual is al
 
 ## Where conversations happen
 
-- **GitHub issues and pull requests** in this repository: the contribution forms and the
-  [reviewer guide](REVIEWING.md) are the way in.
+- **Pull requests** in this repository: a review file, as the [reviewing guide](REVIEWING.md)
+  describes, is the way in.
 - **GitHub Discussions**, for questions, ideas, and anything that is not yet an issue.
 - **Reviewer coordination** runs by email today: <contribute@legesher.com>, mentioning your
   language. Per-language channels come as native-review activity grows.
