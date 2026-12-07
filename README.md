@@ -1,4 +1,4 @@
-<img src="/assets/README-language-packs.jpg" alt="legesher language packs: legesher/language-packs" align="center"/>
+<img src="/assets/README-in-your-language.jpg" alt="legesher in your language: legesher/in-your-language" align="center"/>
 
 <h1 align="center">Legesher In Your Language</h1>
 <blockquote align="center">What if the foundation of programming was in your language? ✏️💻</blockquote>
