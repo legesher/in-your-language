@@ -11,7 +11,7 @@ Not a review? Delete the checklist and fill in "Not a review" instead.
 - [ ] Every suggestion has my reasoning in Comments.
 - [ ] Each commit is signed off (`git commit -s`).
 
-AI help (one line, see [AI-Assisted Contributions](https://github.com/legesher/language-packs/blob/main/AI_CONTRIBUTIONS.md)):
+AI help (one line, see [AI-Assisted Contributions](https://github.com/legesher/in-your-language/blob/main/AI_CONTRIBUTIONS.md)):
 
 A maintainer replies within 7 days.
 
