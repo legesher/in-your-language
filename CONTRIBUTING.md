@@ -16,8 +16,9 @@ boxes, and open a pull request. The
 If a current word is harmful or wrong in meaning and you have no replacement to offer, say so in the
 Comments column of your review, or write to <contribute@legesher.com>.
 
-More ways to contribute are coming. To ask for a language that has no pack yet, use the
-[new language request](https://github.com/legesher/legesher/issues/new?template=add_language.yml).
+More ways to contribute are coming. A language that has no pack yet starts in your
+[Legesher profile](https://app.legesher.io/profile#languages): add the language there. Once a
+first draft of its pack exists, its template appears in `reference/` and you can review it here.
 
 ## Before you contribute
 
