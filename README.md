@@ -20,13 +20,13 @@ Reviews arrive as pull requests. You need a GitHub account and to be comfortable
 3. Fill in "About you", tick the Required boxes under "Before you submit", and keep one choice on the "Credit me as" line.
 4. Open a pull request with your file, with each commit signed off (`git commit -s`).
 
-A maintainer runs the review check and replies within 7 days, naming exactly what to fix if anything needs to change. The [reviewing guide](REVIEWING.md#start-here-review-by-pull-request) walks through each step.
+The review check runs automatically on your pull request. A maintainer reads every line and replies within 7 days, naming exactly what to fix if anything needs to change. The [reviewing guide](REVIEWING.md#start-here-review-by-pull-request) walks through each step.
 
 More ways to contribute are coming. For now, every review starts with a pull request.
 
 ## How your contribution helps shape the future
 
-1. A maintainer runs the review check on your pull request, reads every line, and replies within 7 days.
+1. The review check runs automatically on your pull request, and a maintainer reads every line and replies within 7 days.
 2. Once it is cleared, your word is added to the **[language corpus](https://huggingface.co/datasets/legesher/language-corpus)** on Hugging Face. The corpus holds every word anyone has offered for a term and every endorsement it has received. It is openly licensed (CC BY 4.0), and contributors appear in it only as opaque ids.
 3. Reviewers who speak the language endorse the words they would teach.
 4. When a language has enough review, its pack is released again with the community's words.

@@ -36,8 +36,8 @@ Good to know before you start:
 - **A suggestion adds an option. It never replaces the current word.** Other reviewers can endorse
   it, and a pack changes only when the evidence says so (§6, §9). If you would teach a different
   word, put it in Suggested.
-- **You get a reply within 7 days.** A maintainer runs the review check, reads every line, and
-  replies on the pull request: either it is ready to merge, or the reply names exactly what to fix.
+- **You get a reply within 7 days.** The review check runs automatically; a maintainer reads every
+  line and replies on the pull request: either it is ready to merge, or the reply names exactly what to fix.
 - **Fixes go on the same branch.** Push to the branch your pull request came from, with each commit
   signed off. To add a missing sign-off to your last commit, run `git commit --amend -s --no-edit`
   and push again with `--force-with-lease`.
@@ -139,7 +139,8 @@ including words other people proposed. Rank your endorsements: slot 1 means "shi
 descriptors such as transliteration, loanword, established, coinage, region, or register. Passing on
 a word is always allowed and means "no opinion". It is never held against the word or against you.
 (In the template, `✓` in Comments endorses, `Keep` plus a note endorses with a recorded limitation,
-a word in Suggested offers an option, and an untouched row is a pass.)
+a word in Suggested offers an option, and an untouched row is a pass. The file has no ranking yet:
+ranking comes with the later review surface, and a tag such as loanword goes in Comments.)
 
 **There are no downvotes.** Disagree by endorsing a better word, or by proposing one. A flag is
 reserved for real problems (harmful, wrong in meaning, wrong register, spam): say so in the Comments
@@ -199,9 +200,9 @@ request; after a pack version bump, the new review is a new file,
 username in the file name must be the account that opens the pull request. AI help with formatting
 is welcome; the linguistic judgment must be yours, and the consent block says so.
 
-Submit the file as a pull request into `reviews/<tag>/`. A maintainer runs the review check on
-your pull request (an automatic check is being set up), does the human screen, and replies within
-7 days. **Merging means your evidence is accepted** and goes through the same import, screening,
+Submit the file as a pull request into `reviews/<tag>/`. The review check runs automatically on
+every pull request that adds or changes a file there (for a first-time contributor, once a
+maintainer approves the run). A maintainer then does the human screen and replies within 7 days. **Merging means your evidence is accepted** and goes through the same import, screening,
 and corpus steps as every other contribution.
 
 One rule: **a review file is public.** Never put an email address or private contact detail in one.

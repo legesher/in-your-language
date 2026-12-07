@@ -1,6 +1,6 @@
 # Reviews
 
-Reviews are submitted to this folder by pull request, one file per review session: your language's
+Reviews are submitted to this folder by pull request, one file per reviewer and pack version: your language's
 reference template (`reference/<tag>.md`) with the Suggested and Comments columns filled in. The
 [reviewing guide](../REVIEWING.md#start-here-review-by-pull-request) explains each step, and
 [section 7](../REVIEWING.md#7-reviewing-by-file) covers the file in detail.
@@ -12,8 +12,8 @@ reference template (`reference/<tag>.md`) with the Suggested and Comments column
    version bump, a new review is `<tag>-<your-github-username>-<pack-version>.md`.
 2. Fill in "About you", tick the Required boxes under "Before you submit", and keep one choice on
    the "Credit me as" line.
-3. Open a pull request, each commit signed off. A maintainer runs the review check on your pull
-   request (an automatic check is being set up).
+3. Open a pull request, each commit signed off. The review check runs automatically on it (for a
+   first-time contributor, once a maintainer approves the run) and names each problem it finds.
 4. A maintainer replies within 7 days. When the pull request is merged, your review goes through the
    same import, screening, and corpus steps as every other contribution.
 
