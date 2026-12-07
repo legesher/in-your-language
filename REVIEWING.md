@@ -143,7 +143,7 @@ a word in Suggested offers an option, and an untouched row is a pass.)
 
 **There are no downvotes.** Disagree by endorsing a better word, or by proposing one. A flag is
 reserved for real problems (harmful, wrong in meaning, wrong register, spam): say so in the Comments
-column of that row with a sentence of explanation, or write to <contribute@legesher.com> if it should
+column of that row with a sentence of explanation, or write to <support@legesher.com> if it should
 not wait for a review. A maintainer reads every comment and follows up on each one. Flags do not
 change a score.
 

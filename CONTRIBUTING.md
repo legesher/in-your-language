@@ -14,7 +14,7 @@ boxes, and open a pull request. The
 [section 7](REVIEWING.md#7-reviewing-by-file) covers the file in detail.
 
 If a current word is harmful or wrong in meaning and you have no replacement to offer, say so in the
-Comments column of your review, or write to <contribute@legesher.com>.
+Comments column of your review, or write to <support@legesher.com>.
 
 More ways to contribute are coming. A language that has no pack yet starts in your
 [Legesher profile](https://app.legesher.io/profile#languages): add the language there. Once a
