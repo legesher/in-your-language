@@ -1,5 +1,5 @@
-<!-- legesher-review-template format=1 pack=legesher-i18n-python-ar pack_version=0.0.5 python=3.14 code=ar bcp47=ar digest=f79f204e7f68 -->
-# Arabic (العربية) · legesher-i18n-python-ar 0.0.5 · Python 3.14
+<!-- legesher-review-template format=1 pack=legesher-i18n-python-ar pack_version=0.0.7 python=3.14 code=ar bcp47=ar digest=4194b29dd9a7 -->
+# Arabic (العربية) · legesher-i18n-python-ar 0.0.7 · Python 3.14
 
 ![Legesher](https://img.shields.io/badge/Legesher-ar-blue?style=for-the-badge&logo=python&logoColor=white)
 ![Script](https://img.shields.io/badge/Script-Arabic-green?style=for-the-badge)
@@ -8,7 +8,7 @@
 
 > Write Python code in Arabic. This guide shows the Arabic words Legesher
 > understands for Python's keywords, built-in functions, exceptions and
-> reserved words, as shipped in `legesher-i18n-python-ar` 0.0.5.
+> reserved words, as shipped in `legesher-i18n-python-ar` 0.0.7.
 >
 > **Note:** This is a right-to-left (RTL) language. RTL support is a work in
 > progress; the words below render in the same order a Python source line shows
@@ -16,10 +16,10 @@
 
 This file is also the review template for this pack. To review it, copy this file to
 `reviews/ar/ar-<your-github-username>.md` in the
-[language-packs repository](https://github.com/legesher/language-packs), fill in the Suggested and
+[in-your-language repository](https://github.com/legesher/in-your-language), fill in the Suggested and
 Comments columns for the terms you want to review, and open a pull request. Untouched rows
 mean "no opinion". The full guide is
-[REVIEWING.md](https://github.com/legesher/language-packs/blob/main/REVIEWING.md).
+[REVIEWING.md](https://github.com/legesher/in-your-language/blob/main/REVIEWING.md).
 
 The words shown are the Python 3.14 view of this pack, its newest version file.
 The pack also covers Python 3.10 to 3.13. Where an earlier Python version uses a different word, the
@@ -57,7 +57,7 @@ Do not put an email address in this file. It is public. To reach us privately, w
 | **Language** | Arabic |
 | **Native Name** | العربية |
 | **Script** | Arabic |
-| **Pack** | `legesher-i18n-python-ar` 0.0.5 |
+| **Pack** | `legesher-i18n-python-ar` 0.0.7 |
 | **Python view** | 3.14 (version files: 3.10, 3.11, 3.12, 3.13, 3.14) |
 | **ISO 639-2** | `ara` |
 | **BCP 47 Tag** | `ar` |
@@ -68,7 +68,7 @@ Do not put an email address in this file. It is public. To reach us privately, w
 
 These are Python's reserved words translated to Arabic (39 terms).
 
-| Key | English | Arabic · 0.0.5 · Python 3.14 | Applies to | Suggested | Comments |
+| Key | English | Arabic · 0.0.7 · Python 3.14 | Applies to | Suggested | Comments |
 | --- | ------- | ---------------------------- | ---------- | --------- | -------- |
 | `keywords.and` | `and` | `و` | 3.10+ | | |
 | `keywords.as` | `as` | `كَمَا` | 3.10+ | | |
@@ -114,7 +114,7 @@ These are Python's reserved words translated to Arabic (39 terms).
 
 Python's built-in functions and types in Arabic (73 terms).
 
-| Key | English | Arabic · 0.0.5 · Python 3.14 | Applies to | Suggested | Comments |
+| Key | English | Arabic · 0.0.7 · Python 3.14 | Applies to | Suggested | Comments |
 | --- | ------- | ---------------------------- | ---------- | --------- | -------- |
 | `builtins.__import__` | `__import__` | `__استيراد__` | 3.10+ | | |
 | `builtins.abs` | `abs` | `القيمةالمطلقة` | 3.10+ | | |
@@ -194,7 +194,7 @@ Python's built-in functions and types in Arabic (73 terms).
 
 Exception classes for error handling (70 terms).
 
-| Key | English | Arabic · 0.0.5 · Python 3.14 | Applies to | Suggested | Comments |
+| Key | English | Arabic · 0.0.7 · Python 3.14 | Applies to | Suggested | Comments |
 | --- | ------- | ---------------------------- | ---------- | --------- | -------- |
 | `exceptions.arithmeticerror` | `arithmeticerror` | `خطأحسابي` | 3.10+ | | |
 | `exceptions.assertionerror` | `assertionerror` | `خطأالتأكيد` | 3.10+ | | |
@@ -273,7 +273,7 @@ Python conventions like `self` and `cls` translated deterministically by the
 language pack rather than the LLM (2 terms). Distinct from keywords because they
 aren't actual keywords in the Python language.
 
-| Key | English | Arabic · 0.0.5 · Python 3.14 | Applies to | Suggested | Comments |
+| Key | English | Arabic · 0.0.7 · Python 3.14 | Applies to | Suggested | Comments |
 | --- | ------- | ---------------------------- | ---------- | --------- | -------- |
 | `implicit_params.cls` | `cls` | `الصفنفسه` | 3.10+ | | |
 | `implicit_params.self` | `self` | `نفس` | 3.10+ | | |
@@ -312,8 +312,8 @@ Here's an example showing Arabic Python code with Legesher:
     # توضيح try/except
     التجربة:
         المضروب(-1)
-    ماعدا خطأالقيمة كَمَا خطأ:
-        طَبْع(f"خطأ: {خطأ}")
+    ماعدا خطأالقيمة كَمَا الخطأ:
+        طَبْع(f"خطأ: {الخطأ}")
     أخيراً:
         طَبْع("انتهى!")
 
@@ -342,9 +342,9 @@ review; they often matter more than any single word.
 
 ## How to submit this review
 
-1. Copy this file to `reviews/ar/ar-<your-github-username>.md` in
-   [language-packs](https://github.com/legesher/language-packs). The username in the name must be the account that
-   opens the pull request.
+1. Copy this file to `reviews/ar/ar-<your-github-username>.md` in the
+   [in-your-language repository](https://github.com/legesher/in-your-language). The username in the name must be the
+   account that opens the pull request.
 2. For each term you have an opinion on: `✓` in Comments endorses the current word; `Keep` plus a
    note endorses it with a recorded limitation; a word in Suggested plus your reasoning in Comments
    proposes a replacement. Leave the other rows untouched, and leave the first line of the file and
@@ -354,5 +354,5 @@ review; they often matter more than any single word.
 4. A second review of the same pack version updates your existing file. After a pack version bump,
    start a new file named `ar-<your-github-username>-<pack-version>.md` from the regenerated template.
 
-The guide is [REVIEWING.md](https://github.com/legesher/language-packs/blob/main/REVIEWING.md); the folder rules are in
-[reviews/README.md](https://github.com/legesher/language-packs/blob/main/reviews/README.md).
+The guide is [REVIEWING.md](https://github.com/legesher/in-your-language/blob/main/REVIEWING.md); the folder rules are
+in [reviews/README.md](https://github.com/legesher/in-your-language/blob/main/reviews/README.md).
