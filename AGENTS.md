@@ -1,4 +1,4 @@
-# AGENTS.md: working in language-packs
+# AGENTS.md: working in the in-your-language repository
 
 Context for AI coding assistants helping a contributor in this repository.
 

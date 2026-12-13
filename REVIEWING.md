@@ -329,6 +329,6 @@ cites the guideline. Appeals follow the [Code of Conduct](CODE_OF_CONDUCT.md)'s 
 - **Privacy, credit, or withdrawal**: <privacy@legesher.com>
 - **Conduct**: <support@legesher.com>
 - **Everything else**:
-  [GitHub Discussions](https://github.com/legesher/language-packs/discussions)
+  [GitHub Discussions](https://github.com/legesher/in-your-language/discussions)
 
 If something here reads as unclear or unkind, please tell us.
