@@ -35,8 +35,8 @@ Please read these first:
 
 1. The review check runs automatically on your pull request, and a maintainer reads every line
    before anything is imported or exported.
-2. Within 7 days, a maintainer replies on the pull request: either it is ready to merge, or the reply
-   names exactly what to fix. Push fixes to the same branch, with each commit signed off.
+2. A maintainer replies on the pull request: either it is ready to merge, or the reply names exactly
+   what to fix. Push fixes to the same branch, with each commit signed off.
 3. After the merge, a maintainer imports your review, and your endorsements and suggestions appear
    in the next published release of the
    [language corpus](https://huggingface.co/datasets/legesher/language-corpus). A new word you

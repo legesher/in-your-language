@@ -13,7 +13,7 @@ Not a review? Delete the checklist and fill in "Not a review" instead.
 
 AI help (one line, see [AI-Assisted Contributions](https://github.com/legesher/in-your-language/blob/main/AI_CONTRIBUTIONS.md)):
 
-A maintainer replies within 7 days.
+A maintainer reads every line and replies on this pull request.
 
 ## Not a review?
 
