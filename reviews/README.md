@@ -14,8 +14,8 @@ reference template (`reference/<tag>.md`) with the Suggested and Comments column
    the "Credit me as" line.
 3. Open a pull request, each commit signed off. The review check runs automatically on it (for a
    first-time contributor, once a maintainer approves the run) and names each problem it finds.
-4. A maintainer replies within 7 days. When the pull request is merged, your review goes through the
-   same import, screening, and corpus steps as every other contribution.
+4. A maintainer reads every line and replies on the pull request. When it is merged, your review
+   goes through the same import, screening, and corpus steps as every other contribution.
 
 ## Rules
 
