@@ -37,7 +37,8 @@ Good to know before you start:
   it, and a pack changes only when the evidence says so (§6, §9). If you would teach a different
   word, put it in Suggested.
 - **You get a reply on your pull request.** The review check runs automatically; a maintainer reads
-  every line and replies: either it is ready to merge, or the reply names exactly what to fix.
+  every line and replies: either your pull request is ready to merge, or the reply names exactly
+  what to fix.
 - **Fixes go on the same branch.** Push to the branch your pull request came from, with each commit
   signed off. To add a missing sign-off to your last commit, run `git commit --amend -s --no-edit`
   and push again with `--force-with-lease`.
@@ -202,7 +203,8 @@ is welcome; the linguistic judgment must be yours, and the consent block says so
 
 Submit the file as a pull request into `reviews/<tag>/`. The review check runs automatically on
 every pull request that adds or changes a file there (for a first-time contributor, once a
-maintainer approves the run). A maintainer then does the human screen and replies on the pull request. **Merging means your evidence is accepted** and goes through the same import, screening,
+maintainer approves the run). A maintainer then does the human screen and replies on the pull
+request. **Merging means your evidence is accepted** and goes through the same import, screening,
 and corpus steps as every other contribution.
 
 One rule: **a review file is public.** Never put an email address or private contact detail in one.
@@ -313,8 +315,8 @@ applying to you retroactively.
 **A person reads your submission before it goes anywhere.** Everything a stranger submits is held
 until a maintainer has looked at it: mechanical validators run first, and then a human judges the
 rendering itself before it becomes visible to other reviewers or exported to the corpus. There is
-one maintainer today, so screening moves as capacity allows, and every submission gets a reply on
-its pull request.
+one maintainer today, so screening moves as capacity allows, and you get a first reply on your
+pull request.
 
 Automated checks catch what a machine can catch (invalid identifiers, invisible and confusable
 characters). The judgment on the word itself is a person's, and nothing clears without one.
