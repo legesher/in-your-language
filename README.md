@@ -40,7 +40,7 @@ from datasets import load_dataset
 options = load_dataset("legesher/language-corpus", "options")
 ```
 
-The packs that ship are published as the [language-packs dataset](https://huggingface.co/datasets/legesher/language-packs). The engine that reads them is released separately.
+The packs that ship are published as the [language-packs dataset](https://huggingface.co/datasets/legesher/language-packs) on Hugging Face and as the [`legesher-packs` package](https://pypi.org/project/legesher-packs/) on PyPI. The engine that reads them is released separately.
 
 ## Ground Rules
 
